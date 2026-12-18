@@ -1,0 +1,1 @@
+Première version de Voxa : enregistrement d’entretien, transcription locale Whisper avec séparation automatique des voix (« Voix 1 > texte »), lecteur intégré, renommage des locuteurs, copie/partage et modèles téléchargeables en deux qualités (Base et Small), le tout sans compte ni clé API.

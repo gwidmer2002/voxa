@@ -1,0 +1,1 @@
+transcription,entretien,interview,enregistrement,voix,dictee,whisper,local,hors ligne,compte rendu

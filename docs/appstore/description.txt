@@ -1,0 +1,23 @@
+MyInterviewer enregistre vos conversations et les transcrit entièrement sur votre iPhone, sans envoyer votre audio sur Internet.
+
+VOTRE ENTRETIEN, EN DEUX VOIX
+Séparation automatique des locuteurs : chaque prise de parole est attribuée à « Voix 1 », « Voix 2 », etc., dans l’ordre d’apparition. Renommez ensuite les voix avec les noms de vos interlocuteurs (par exemple « Journaliste » et « Camille Roy »).
+
+100 % LOCAL, SANS COMPTE NI CLÉ API
+Le moteur open source sherpa-onnx (Whisper + séparation des voix pyannote/3D-Speaker) tourne directement sur l’iPhone. Aucun serveur, aucun compte, aucun abonnement : après le téléchargement unique des modèles, tout fonctionne même en mode avion.
+
+DEUX QUALITÉS AU CHOIX
+Base (≈ 206 Mo, rapide) ou Small (≈ 421 Mo, plus précis), en français et dans cinq autres langues (anglais, espagnol, allemand, italien, portugais).
+
+PENSÉ POUR L’ÉCOUTE ET LA LECTURE
+• Enregistrement avec minuteur, onde sonore en direct, pause/reprise
+• Lecteur intégré : ±10 s, vitesse 1× à 2×, lecture dès un échange précis
+• Deux affichages : mise en page entretien et texte brut « Voix 1 > texte »
+• Copie et partage de la transcription en un geste
+
+CONFIDENTIALITÉ
+Vos enregistrements et transcriptions restent dans l’application, sur votre iPhone. Les modèles sont téléchargés une seule fois depuis Hugging Face et GitHub ; ensuite, plus rien ne quitte votre appareil.
+
+Une démonstration intégrée (« Créer lentement — Camille Roy ») vous permet de découvrir l’interface sans rien enregistrer.
+
+MyInterviewer nécessite iOS 17.0 ou ultérieur et un microphone pour enregistrer.

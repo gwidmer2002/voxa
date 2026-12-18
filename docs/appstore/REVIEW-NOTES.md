@@ -1,0 +1,11 @@
+# Notes pour la relecture App Store / TestFlight
+
+- **Aucun compte requis** : l’application démarre directement sur la bibliothèque. Aucune connexion, aucun abonnement, aucun identifiant à fournir.
+- **Démonstration intégrée** : l’entretien « Créer lentement — Camille Roy » est présent dès le premier lancement pour tester l’interface sans microphone ni modèle téléchargé.
+- **Fonctionnalité principale** : enregistrer un entretien (microphone), transcrire localement avec Whisper et séparer les voix (diarisation pyannote/3D-Speaker via sherpa-onnx). Les modèles (≈206 Mo Base / ≈421 Mo Small) se téléchargent depuis les réglages, une seule fois ; ensuite tout fonctionne hors ligne.
+- **Microphone** : demandé uniquement au démarrage d’un enregistrement initié par l’utilisateur (texte système : « Voxa utilise le microphone pour enregistrer vos entretiens et les transcrire »). Aucun enregistrement en arrière-plan (`enableBackgroundRecording: false`) ; la lecture en arrière-plan est également désactivée.
+- **Confidentialité** : aucune donnée n’est collectée ni envoyée (voir page de confidentialité). Déclaration App Store Connect : « Data Not Collected ».
+- **Chiffrement** : l’application n’utilise que les API système (HTTPS des URL de modèles) ; aucun chiffrement non exempté (`ITSAppUsesNonExemptEncryption` absent/false). Le téléchargement des modèles utilise uniquement la pile réseau système.
+- **Contenu généré par l’utilisateur** : les transcriptions sont produites à partir des enregistrements de l’utilisateur sur son propre appareil ; elles ne sont jamais publiées ni partagées par l’application sans action explicite de l’utilisateur (boutons Copier/Partager iOS). L’application ne contient aucun contenu offensant et n’offre aucun canal de communication entre utilisateurs.
+- **Test rapide pour le relecteur** : 1) ouvrir l’entretien de démonstration, tester le lecteur et le basculement « Entretien / Texte brut » ; 2) Réglages → télécharger le modèle Base (réseau requis, quelques minutes) ; 3) Nouvel entretien → enregistrer quelques phrases → Terminer → la transcription défile en 3 étapes (séparation des voix, transcription, mise en forme).
+- **iOS minimum** : 16.4 (requis par le module natif sherpa-onnx).
